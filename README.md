@@ -24,6 +24,10 @@ Feed it technical text, get back four sections, because apparently that's what i
 3. **What We're Doing**: the fix, described as something other than "we're looking into it"
 4. **Status / ETA**: where things stand, without inventing a date to make the ticket look closed
 
+Each section defaults to a couple of plain sentences. It only turns into a bullet list when there's
+genuinely more than one thing to say, like two separate fixes under What We're Doing, so stakeholders
+who skim get something to skim without the whole update looking like a template a bot filled out.
+
 Key technical terms survive the translation, with a quick plain-language gloss the first time they
 show up, because stakeholders occasionally need to repeat the term to someone else on the technical
 side, and "the thing with the cache" doesn't hold up in a meeting.

@@ -44,13 +44,18 @@ it's in English, respond in English. And so on for any other language.
 
 ## Output structure
 
-Always write the narrative in four sections, in this order, as flowing prose within each section
-(not technical bullet lists):
+Always write the narrative in four sections, in this order:
 
 1. **What Happened**: a plain-language description of the issue, free of unexplained jargon.
 2. **Impact**: who or what is affected, and how (users, transactions, a specific feature, etc.).
 3. **What We're Doing**: the mitigation or fix currently in progress or planned.
 4. **Status / ETA**: current status and expected resolution time, if known.
+
+Default each section to one or two flowing sentences, not a bullet list. Switch that section to
+bullets only when it genuinely contains more than one distinct item, for example two or more
+affected user groups under Impact, or two or more separate fixes under What We're Doing. Don't
+bullet a section that only has one point just to make it look scannable; a single bullet reads more
+robotic than a plain sentence.
 
 ## Handling technical terms
 
@@ -123,8 +128,12 @@ A small number of customers making payments during peak hours may see a duplicat
 We haven't yet confirmed exactly how many transactions were affected (**TBC**).
 
 **What We're Doing**
-The engineering team is increasing the consumer's confirmation timeout and adding a safeguard so a
-single payment event can never trigger more than one charge, even if it gets retried.
+The engineering team is working on two fixes:
+
+- Increasing the message queue consumer's confirmation timeout so it has more time to respond
+  during peak traffic.
+- Adding a safeguard so a single payment event can never trigger more than one charge, even if it
+  gets retried.
 
 **Status / ETA**
 The fix is in progress and currently being tested. Estimated completion date: **TBC**, pending
